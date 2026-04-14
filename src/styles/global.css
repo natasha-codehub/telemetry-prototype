@@ -1,0 +1,420 @@
+/* Salesforce Lightning Design System color tokens */
+:root {
+  --color-primary: #0070d2;
+  --color-primary-dark: #005fb2;
+  --color-success: #2e7d32;
+  --color-critical: #c62828;
+  --color-warning: #f57c00;
+  --color-bg: #f3f2f2;
+  --color-card: #ffffff;
+  --color-text: #16325c;
+  --color-text-muted: #54698d;
+  --color-border: #dddbda;
+  --color-nav: #16325c;
+  --radius: 4px;
+  --shadow: 0 2px 4px rgba(0,0,0,0.12);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Salesforce Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+}
+
+/* ── Top Nav ─────────────────────────────────────────────── */
+.top-nav {
+  background: var(--color-nav);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  height: 52px;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.top-nav__logo {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.top-nav__logo span {
+  color: #4bc8eb;
+}
+
+.top-nav__breadcrumb {
+  font-size: 0.8rem;
+  color: #a8c0e0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.top-nav__breadcrumb a { color: #4bc8eb; text-decoration: none; }
+.top-nav__breadcrumb a:hover { text-decoration: underline; }
+
+/* ── Page layout ─────────────────────────────────────────── */
+.page-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+/* ── Card ────────────────────────────────────────────────── */
+.card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+.card__header {
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card__title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ── Account page ────────────────────────────────────────── */
+.account-hero {
+  background: linear-gradient(135deg, var(--color-nav) 0%, #1e4a7a 100%);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 28px 32px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.account-hero__name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.account-hero__sub {
+  font-size: 0.9rem;
+  color: #a8c0e0;
+  margin-top: 4px;
+}
+
+.account-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.account-field__label {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.account-field__value {
+  font-size: 0.95rem;
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+/* ── Buttons ─────────────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background 0.15s, opacity 0.15s;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: #fff;
+}
+.btn-primary:hover { background: var(--color-primary-dark); }
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
+}
+.btn-outline:hover { background: #e8f4ff; }
+
+.btn-outline.active {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* ── Toggle bar ──────────────────────────────────────────── */
+.toggle-bar {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius);
+  overflow: hidden;
+  width: fit-content;
+  margin-bottom: 20px;
+}
+
+.toggle-bar .btn {
+  border-radius: 0;
+  border: none;
+  background: #fff;
+  color: var(--color-primary);
+}
+.toggle-bar .btn.active {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+/* ── Map ─────────────────────────────────────────────────── */
+.map-container {
+  height: 480px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+/* ── Table ───────────────────────────────────────────────── */
+.fleet-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.fleet-table thead th {
+  background: #f4f6f8;
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text-muted);
+  border-bottom: 2px solid var(--color-border);
+  white-space: nowrap;
+}
+
+.fleet-table tbody tr {
+  cursor: pointer;
+  transition: background 0.1s;
+}
+.fleet-table tbody tr:hover { background: #f0f7ff; }
+
+.fleet-table tbody td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+
+/* ── Fill level bar ──────────────────────────────────────── */
+.fill-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 120px;
+}
+.fill-bar-track {
+  flex: 1;
+  height: 8px;
+  background: #e4e7ea;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.fill-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s;
+}
+.fill-bar-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  width: 32px;
+  text-align: right;
+}
+
+/* ── Status badge ────────────────────────────────────────── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.badge-ok    { background: #e8f5e9; color: var(--color-success); }
+.badge-warning  { background: #fff3e0; color: var(--color-warning); }
+.badge-critical { background: #ffebee; color: var(--color-critical); }
+
+/* ── Semi gauge ──────────────────────────────────────────── */
+.semi-gauge-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.semi-gauge-label {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-top: -20px;
+}
+.semi-gauge-sub {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+/* ── Detail layout ───────────────────────────────────────── */
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.detail-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+/* ── Weather panel ───────────────────────────────────────── */
+.weather-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  text-align: center;
+}
+.weather-icon { font-size: 2.5rem; }
+.weather-temp { font-size: 1.6rem; font-weight: 700; }
+.weather-cond { font-size: 0.9rem; color: var(--color-text-muted); }
+.weather-wind { font-size: 0.82rem; color: var(--color-text-muted); }
+
+/* ── AI Forecast card ────────────────────────────────────── */
+.ai-card { position: relative; }
+.ai-result { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+
+.ai-stat-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.ai-stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+.ai-stat-unit { font-size: 0.9rem; color: var(--color-text-muted); }
+
+.ai-reasoning {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: #f4f6f8;
+  border-left: 3px solid var(--color-primary);
+  padding: 10px 14px;
+  border-radius: 0 4px 4px 0;
+}
+
+.ai-dispatch {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-warning);
+}
+
+.ai-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid #dde;
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.ai-error {
+  color: var(--color-critical);
+  font-size: 0.88rem;
+  background: #ffebee;
+  padding: 10px;
+  border-radius: var(--radius);
+}
+
+/* ── Tank detail header ──────────────────────────────────── */
+.tank-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.tank-header h1 { font-size: 1.5rem; }
+.tank-header p { color: var(--color-text-muted); font-size: 0.9rem; margin-top: 4px; }
+
+/* ── Computed forecast row (table) ───────────────────────── */
+.days-to-empty {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.days-ok     { color: var(--color-success); }
+.days-warn   { color: var(--color-warning); }
+.days-crit   { color: var(--color-critical); }
+
+/* ── Responsive ──────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .detail-grid, .detail-grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .account-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .map-container { height: 320px; }
+  .fleet-table thead th:nth-child(3) { display: none; }
+  .fleet-table tbody td:nth-child(3) { display: none; }
+}
